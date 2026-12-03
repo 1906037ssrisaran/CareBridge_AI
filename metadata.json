@@ -1,0 +1,6 @@
+{
+  "name": "CareBridge AI — Readmission Risk & Care Coordination",
+  "description": "Preventing Avoidable Readmissions Through Explainable AI (XGBoost + SHAP) and Intelligent Care Coordination powered by Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
